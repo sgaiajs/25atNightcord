@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <style>css</style>
+<html></html>
+<style></style>
+</style>
+<meta charset="UTF-8">
+<title>25时Nightcord见 介绍</title>
+<style>
+/* 背景图，全屏 */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+  text-align: center;
+  background: url('kanade.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* 半透明内容盒子 */
+.container {
+  background: rgba(0,0,0,0.6);
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+/* 头像图片 */
+kanade class.avatar {
+  width: 200px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* 标题 */
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+/* 副标题/介绍 */
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* 音乐播放器 */
+audio {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* 浮动动画 */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <img src="kanade avatar.jpg" alt="kanade" class="avatar">
+  <h1>宵崎奏</h1>
+  <p>宵崎奏是25时里的歌手,以甜美的嗓音和治愈风格闻名。<br>
+     她的歌曲富有情感，深受粉丝喜爱。</p>
+  <p>也是我的推 奏的性格温柔 一心想要拯救任何人尤其是真冬</p>
+  <!-- 音乐播放器，循环播放 -->
+  <audio controls autoplay loop>
+    <source src="music.mp3.mp3" type="audio/mpeg">
+    你的浏览器不支持音频播放。
+  </audio>
+</div>
+
+</body>
+</html>
+<!-- 发光按钮 -->
+  <div>
+    <button class="button" onclick="addEnergy(1)">给她送能量</button>
+    <p id="energy">能量值:1</p>
+  </div>
+</div>
+
+<script>
+let energy1;
+function addEnergy() {
+  energy += 1;
+  if(energy > 100) energy = 100;
+  document.getElementById("energy").innerText = "能量值：" + energy;
+}
+
+
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>宵崎奏互动站</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  background: url('kanade.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  background: rgba(0,0,0,0.6);
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.avatar {
+  width: 200px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-top: 30px;
+  color: #38bff800;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+audio {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: #38bdf8;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #38bdf880;
+  transition: 0.3s;
+  animation: glow 2s infinite; /* 持续发光 */
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #38bdf8, 
+              0 0 40px #38bdf8, 
+              0 0 60px #38bdf8, 
+              0 0 80px #38bdf8, 
+              0 0 100px #38bdf8;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 20px #38bdf8; }
+  50% { box-shadow: 0 0 40px #38bdf8, 0 0 80px #38bdf8; }
+  100% { box-shadow: 0 0 20px #38bdf8; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <img src="ena avatar.webp" alt="东云绘名" class="avatar">
+  <h1>绘名</h1>
+
+  <!-- 多段介绍 -->
+  <h2>音乐风格</h2>
+  <p>绘名的音乐风格多样，包括抒情、轻快和电子风格，每一首作品都充满情感和故事性，让听者沉浸其中。</p>
+
+  <h2>人物设定</h2>
+  <p>绘名的性格超级坚强25时没她不行，每一首歌都配合角色风格，为粉丝带来完整的视听体验。</p>
+
+  <h2>粉丝互动</h2>
+  <p>她的粉丝群体活跃，喜欢制作同人、翻唱和创作相关内容，形成良好的互动氛围，增强粉丝与角色的联系。</p>
+
+  <h2>特色亮点</h2>
+  <p>绘名的声音甜美且治愈，同时作品中融合故事性与画面感尤其是和瑞希的故事，是歌手中非常具有辨识度的存在。</p>
+
+  <!-- 音乐播放器 -->
+  <audio controls autoplay loop>
+    <source src="music.mp3 2.mp3" type="audio/mpeg">
+    你的浏览器不支持音频播放。
+  </audio>
+
+  <!-- 发光按钮 -->
+  <div>
+    <button class="button" onclick="addEnergy(1)">给她送能量</button>
+    <p id="energy">能量值:1</p>
+  </div>
+</div>
+
+<script>
+let energy = 1;
+function addEnergy1() {
+  energy += 1;
+  if(energy > 100) energy = 100;
+  document.getElementById("energy").innerText = "能量值：" + energy;
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>瑞希互动站</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  background: url('kanade.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  background: rgba(0,0,0,0.6);
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+}
+
+.avatar {
+  width: 200px;
+  border-radius: 50%;
+  border: 3px solid #f59e0b;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 28px;
+  margin-top: 30px;
+  color: #f59e0b;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+audio {
+  margin-top: 20px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: #f59e0b;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 0 20px #f59e0b80;
+  transition: 0.3s;
+  animation: glow 2s infinite; /* 持续发光 */
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #f59e0b, 
+              0 0 40px #f59e0b, 
+              0 0 60px #f59e0b, 
+              0 0 80px #f59e0b, 
+              0 0 100px #f59e0b;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 20px #f59e0b; }
+  50% { box-shadow: 0 0 40px #f59e0b, 0 0 80px #f59e0b; }
+  100% { box-shadow: 0 0 20px #f59e0b; }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <img src="mizuki avatar.jpg" alt="瑞希" class="avatar">
+  <h1>瑞希</h1>
+
+  <!-- 多段介绍 -->
+  <h2>音乐风格</h2>
+  <p>瑞希的声音非常独特 他的声音充满活力 他和绘名的剧情火爆全网。</p>
+
+  <h2>人物设定</h2>
+  <p>瑞希拥有性别的神秘设计这也导致他的声音和音乐作品完美融合，让粉丝体验更完整的视听享受。</p>
+
+  <h2>粉丝互动</h2>
+  <p>她的粉丝喜欢磕cp尤其是和绘名 顺带一提我也喜欢磕。</p>
+
+  <h2>特色亮点</h2>
+  <p>瑞希在25时是不可缺的角色 不然25时只会死气沉沉。</p>
+
+  <!-- 音乐播放器 -->
+  <audio controls autoplay loop>
+    <source src="music.mp3 3.mp3" type="audio/mpeg">
+    你的浏览器不支持音频播放。
+  </audio>
+
+  <!-- 发光按钮 -->
+  <div>
+    <button class="button" onclick="addEnergy1()">给她送能量</button>
+    <p id="energy">能量值：0</p>
+  </div>
+</div>
+
+<script>
+let addEnergy1 = 0;
+function addEnergy1() {
+  energy += 1;
+  if(energy > 100) energy = 100;
+  document.getElementById("energy").innerText = "能量值：" + energy;
+}
+</script>
+
+</body>
+</html>
